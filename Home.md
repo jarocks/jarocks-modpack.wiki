@@ -1,3 +1,5 @@
-Welcome to the wiki!
+### Hello and Welcome
 
-Please join our [Discord](https://discord.gg/5k8Xua) for announcements and general chat.
+This is intended as a loose guide to the server rules, gameplay, and the mods that we have installed.
+
+Remember to join our [Discord](https://discord.gg/5k8Xua) for more info and to post bugs, suggestions, or just show off your creations.
