@@ -1,3 +1,5 @@
+This is a list of all the mods installed on the server (with the exception of dependencies)
+
 * [Botania](https://minecraft.curseforge.com/mc-mods/225643)
 * [Steve's Carts Reborn](https://minecraft.curseforge.com/mc-mods/253462)
 * [Decocraft2](https://minecraft.curseforge.com/mc-mods/79616)
