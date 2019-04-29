@@ -4,4 +4,4 @@ Install the [release](https://github.com/jarocks/jarocks-modpack/releases/latest
 ![install tutorial](https://cdn.discordapp.com/attachments/568134611482181643/568206867759628335/tutorial.gif)
 
 # Joining the server
-The server is available at mc.jarocks.com, please post your Minecraft username in the [Discord](https://discord.gg/5k8Xua) to be added to the whitelist.
+The server is available at `mc.jarocks.com`, please post your Minecraft username in the [Discord](https://discord.gg/5k8Xua) to be added to the whitelist.
