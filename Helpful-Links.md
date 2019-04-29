@@ -1,0 +1,5 @@
+* [Mekanism Wiki](https://wiki.aidancbrady.com/wiki/Main_Page)
+* [Tinkers' Construct Wiki](https://tinkers-construct.fandom.com/wiki/)
+* [Botania Lexicon](https://botaniamod.net/lexicon.php)
+* [Reliquary Wiki](https://github.com/P3pp3rF1y/Reliquary/wiki)
+* [JourneyMap Site](https://journeymap.info/Home)
